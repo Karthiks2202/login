@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0f172a;
+  color:white;
+}
+
+.auth-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.auth-card{
+  background:#1e293b;
+  padding:40px;
+  border-radius:15px;
+  width:350px;
+  box-shadow:0px 5px 20px rgba(0,0,0,0.4);
+}
+
+.auth-card h1{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.auth-card input{
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+  border:none;
+  border-radius:10px;
+  background:#334155;
+  color:white;
+  font-size:16px;
+}
+
+.auth-card button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:#38bdf8;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.auth-card button:hover{
+  background:#0ea5e9;
+}
+
+.page{
+  padding:40px;
+  text-align:center;
+}
+
+.home-buttons{
+  margin-top:30px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.home-buttons button{
+  padding:14px 24px;
+  border:none;
+  border-radius:10px;
+  background:#38bdf8;
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+}
